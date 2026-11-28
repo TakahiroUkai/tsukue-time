@@ -118,6 +118,8 @@
 | 家庭ベースの短い子育て介入の長期追跡(PMC12883591)ほか UCL版 Dhar ら 2026 PDF | PMC12883591 は見送り済み。UCL Discovery の PDF は client_error。未確認 |
 | 親の発達を促す関わりと就学前児の心の健康(Li ら, Frontiers in Public Health, 2026, fpubh.2026.1677781) | 横断研究(21,366人)で因果を言えず、オッズ比も1に近い(0.98・1.04)。本文は約39,900字までしか逐語で読めず、方法の途中で切れた |
 | 親向けの応急手当プログラムの待機群比較試験(PubMed 42191408) | PubMedが client_error で読めなかった。未確認 |
+| 就学前の8週間の運動介入と認知・情緒・運動(Chiu ら, Children, 2026, children13030319) | 準実験で解析33人(介入19・対照14)。本文は約39,900字しか逐語で読めず、結果と限界は要約。情緒尺度の出典にも疑問 |
+| 遊びを取り入れた運動介入のクラスター無作為化試験(Agnese ら, Front Sports Act Living, 2026, fspor.2026.1917249) | 本文は最後まで読めたが、8クラス・解析139人で、評価者は非盲検、対照群の脱落24.2%(介入群6.1%)、事後登録。園での週2回60分の運動で家庭に落とし込みにくく、表と本文の照合もしていない |
 
 ## 実行ログ
 
@@ -152,3 +154,4 @@
 - 2026-11-26: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、meta-analysis sleep/play/feeding、toddler tantrums parent intervention、MDPI preschool mealtime。確認した候補は上の3件で、本文を最後まで確かめられた基準内の研究がなかった。PMCは www.ncbi.nlm.nih.gov が pmc.ncbi.nlm.nih.gov へ302し、転送先が PROVENANCE_REQUIRED になる。この実行では add_repo と claude-artifacts のツールは見つからず(リポジトリは既にあり main に切替えて pull で最新)、追加が無いのでArtifactは更新していない。次回は、PLOS・Frontiers の全文ページで、幼児一般・家庭で試せる題材・主要結果に差がある試験を、検索結果の段階で3件以上並べてから取る。
 - 2026-11-27: 追加なし(見送り)。検索語は preschool RCT parents 2026 PLOS ONE、meta-analysis shared reading/play/sleep/feeding、cluster RCT home-based、bedtime/tantrum RCT、storytelling/emotion talk RCT。確認した候補は上の2件と、見送り済みの PLOS Digital Health(pdig.0001357)・社会性の絵本(fpsyg.2025.1569925)の再出現で、基準を満たす研究がなかった。Frontiers は約39,900字で切れ、後半は要約になる。この実行では add_repo と claude-artifacts のツールは見つからず、追加が無いのでArtifactは更新していない。リポジトリは既にあり main に切替えて git merge --ff-only origin/main で最新。次回は、見送り表と検索結果を先に照らし、PLOS・PMC以外の全文が読める出版社の、幼児一般のRCT/メタ分析を探す。
 - 2026-11-28: 追加なし(見送り)。検索語は father involvement meta-analysis、preschool sleep duration meta-analysis、toddler parent-child interaction RCT、child-led play RCT。候補は幼児の睡眠時間と後の行動・認知(5つの欧州コホートの個人参加者データメタ分析, 2024)。Springer と PMC(PMC10805899)の本文は、web-fetch が PROVENANCE_REQUIRED(許可の確認に答えがなく、再試行不可)で読めなかったため、本文を確かめられず選ばなかった。この回は本文取得ができず、他の候補の確認まで進めなかった。
+- 2026-11-29: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、meta-analysis sleep/play/screen、cluster RCT toddlers、motor skills/tantrums/picky eating。確認した候補は上の2件で基準外。PMC(PMC8656792)は PROVENANCE_REQUIRED で読めず(未確認)。web-fetch は1件ずつ、offset 0・39000・78800 で Frontiers を最後まで逐語で読めた。この実行では add_repo と claude-artifacts のツールは見つからず(リポジトリは既にあり main に切替えて ff で最新)、追加が無いのでArtifactは更新していない。次回は、家庭で試せる題材で、対照群の脱落が小さく主要結果に差がある幼児一般のRCT/メタ分析を、検索結果の段階で3件以上並べてから取る。

@@ -122,6 +122,7 @@
 | 遊びを取り入れた運動介入のクラスター無作為化試験(Agnese ら, Front Sports Act Living, 2026, fspor.2026.1917249) | 本文は最後まで読めたが、8クラス・解析139人で、評価者は非盲検、対照群の脱落24.2%(介入群6.1%)、事後登録。園での週2回60分の運動で家庭に落とし込みにくく、表と本文の照合もしていない |
 | 親のスマホ利用(phubbing)と子の社会情緒のメタ分析(Zhang ら, Psychol Res Behav Manag, 2023, PMC10591670) | 全文は最後まで読めたが、対象は中国の子ども56,275人で平均年齢約13歳。幼児ではなく、ほとんどが横断研究 |
 | 親のスマホ利用と子どもの問題的なメディア利用のメタ分析(Zhang ら, J Med Internet Res, 2025, PMC11799820) | 全文は読めたが、対象の平均年齢は約13.8歳で幼児ではない。信頼区間が推定値を含まない誤記もある |
+| 幼児のADHDリスクに対する親向けトレーニングの無作為化試験(Fuengfoo ら, Translational Pediatrics, 2026, 10.21037/tp-2025-1-898) | 診断・療育寄りの題材で、48人(各群24人)。本文は約39,900字(全69,762字)までしか逐語で読めず、限界は要約のみ。時間×群の交互作用は有意でなく、親の肯定的な関わりの数字が要約内で食い違う |
 
 ## 実行ログ
 
@@ -158,3 +159,4 @@
 - 2026-11-28: 追加なし(見送り)。検索語は father involvement meta-analysis、preschool sleep duration meta-analysis、toddler parent-child interaction RCT、child-led play RCT。候補は幼児の睡眠時間と後の行動・認知(5つの欧州コホートの個人参加者データメタ分析, 2024)。Springer と PMC(PMC10805899)の本文は、web-fetch が PROVENANCE_REQUIRED(許可の確認に答えがなく、再試行不可)で読めなかったため、本文を確かめられず選ばなかった。この回は本文取得ができず、他の候補の確認まで進めなかった。
 - 2026-11-29: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、meta-analysis sleep/play/screen、cluster RCT toddlers、motor skills/tantrums/picky eating。確認した候補は上の2件で基準外。PMC(PMC8656792)は PROVENANCE_REQUIRED で読めず(未確認)。web-fetch は1件ずつ、offset 0・39000・78800 で Frontiers を最後まで逐語で読めた。この実行では add_repo と claude-artifacts のツールは見つからず(リポジトリは既にあり main に切替えて ff で最新)、追加が無いのでArtifactは更新していない。次回は、家庭で試せる題材で、対照群の脱落が小さく主要結果に差がある幼児一般のRCT/メタ分析を、検索結果の段階で3件以上並べてから取る。
 - 2026-11-30: 追加なし(見送り)。検索語は toddlers preschool RCT parents 2026 Frontiers、meta-analysis singing / nap / technoference、picture book prosocial、outdoor free play RCT、Triple P meta-analysis。確認した候補は上の2件と、見送り済みの絵本と向社会行動(fpsyg.2025.1569925)の再出現で、基準外。この実行でも add_repo / claude-artifacts のツールは見つからなかった(Artifactは更新していない)。
+- 2026-12-01: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、toddlers meta-analysis play language、cluster RCT sleep/mealtime/emotion、bedtime story / reading RCT、parenting meta-analysis 2–5 years。取得を試みたのは上の1件(基準外)。ほかは見送り済み(PLOS ONE 0340068、画面時間のメタ分析、JMIR 70886 など)の再出現か、医療・療育寄り(DLD・ADHD・知的障害)で選ばず。nature.com 系・ora.ox.ac.uk 等は未取得(未確認)。この実行では add_repo と claude-artifacts のツールは使わず(リポジトリは既にあり git pull --ff-only で最新)、追加が無いのでArtifactは更新していない。

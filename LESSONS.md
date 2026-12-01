@@ -123,6 +123,8 @@
 | 親のスマホ利用(phubbing)と子の社会情緒のメタ分析(Zhang ら, Psychol Res Behav Manag, 2023, PMC10591670) | 全文は最後まで読めたが、対象は中国の子ども56,275人で平均年齢約13歳。幼児ではなく、ほとんどが横断研究 |
 | 親のスマホ利用と子どもの問題的なメディア利用のメタ分析(Zhang ら, J Med Internet Res, 2025, PMC11799820) | 全文は読めたが、対象の平均年齢は約13.8歳で幼児ではない。信頼区間が推定値を含まない誤記もある |
 | 幼児のADHDリスクに対する親向けトレーニングの無作為化試験(Fuengfoo ら, Translational Pediatrics, 2026, 10.21037/tp-2025-1-898) | 診断・療育寄りの題材で、48人(各群24人)。本文は約39,900字(全69,762字)までしか逐語で読めず、限界は要約のみ。時間×群の交互作用は有意でなく、親の肯定的な関わりの数字が要約内で食い違う |
+| 2~5歳の野菜の摂取を増やす方法の系統的レビュー・メタ分析(Nekitsing ら, Appetite, 2018, 10.1016/j.appet.2018.04.019) | 本文は最後まで読めたが、デザインの件数(3件と13件)、サンプルの最大人数、戦略の結論(味の繰り返し単独か報酬との組み合わせか)など食い違いが10か所以上。多くの研究が質が弱〜中。2018年で最新でもない |
+| 乳幼児の食べ物への繰り返し接触のレビュー(Spill ら, Am J Clin Nutr, 2019, PubMed 30982874) | PubMedが client_error、OUPが PROVENANCE_REQUIRED で本文を読めなかった。未確認 |
 
 ## 実行ログ
 
@@ -160,3 +162,4 @@
 - 2026-11-29: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、meta-analysis sleep/play/screen、cluster RCT toddlers、motor skills/tantrums/picky eating。確認した候補は上の2件で基準外。PMC(PMC8656792)は PROVENANCE_REQUIRED で読めず(未確認)。web-fetch は1件ずつ、offset 0・39000・78800 で Frontiers を最後まで逐語で読めた。この実行では add_repo と claude-artifacts のツールは見つからず(リポジトリは既にあり main に切替えて ff で最新)、追加が無いのでArtifactは更新していない。次回は、家庭で試せる題材で、対照群の脱落が小さく主要結果に差がある幼児一般のRCT/メタ分析を、検索結果の段階で3件以上並べてから取る。
 - 2026-11-30: 追加なし(見送り)。検索語は toddlers preschool RCT parents 2026 Frontiers、meta-analysis singing / nap / technoference、picture book prosocial、outdoor free play RCT、Triple P meta-analysis。確認した候補は上の2件と、見送り済みの絵本と向社会行動(fpsyg.2025.1569925)の再出現で、基準外。この実行でも add_repo / claude-artifacts のツールは見つからなかった(Artifactは更新していない)。
 - 2026-12-01: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、toddlers meta-analysis play language、cluster RCT sleep/mealtime/emotion、bedtime story / reading RCT、parenting meta-analysis 2–5 years。取得を試みたのは上の1件(基準外)。ほかは見送り済み(PLOS ONE 0340068、画面時間のメタ分析、JMIR 70886 など)の再出現か、医療・療育寄り(DLD・ADHD・知的障害)で選ばず。nature.com 系・ora.ox.ac.uk 等は未取得(未確認)。この実行では add_repo と claude-artifacts のツールは使わず(リポジトリは既にあり git pull --ff-only で最新)、追加が無いのでArtifactは更新していない。
+- 2026-12-02: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、vegetables repeated exposure meta-analysis、outdoor/sleep/screen。確認した候補は上の2件で基準外。eprints.whiterose.ac.uk のPDFは web-fetch で offset 0・39911・79822 と取り直すと逐語で読めた(参考文献の一部は要約)。PubMed・OUPは読めず。この実行では add_repo と claude-artifacts のツールは使わず(リポジトリは既にあり main で ff 済み)、追加が無いのでArtifactは更新していない。次回は、検索結果の段階で見送り表と照らし、機関リポジトリでなく出版社の全文HTML(PLOS・Frontiers・MDPI)から、幼児一般のRCT/メタ分析を探す。

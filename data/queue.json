@@ -253,16 +253,76 @@
    "desc": "太い線・のりもの"
   },
   {
+   "id": "t-diff-oni",
+   "tab": "trace",
+   "title": "ちがいさがし おにと まめ",
+   "desc": "3つのちがい・節分"
+  },
+  {
+   "id": "a-dog",
+   "tab": "art",
+   "title": "ぬりえ いぬ",
+   "desc": "太い線・どうぶつ"
+  },
+  {
    "id": "t-trace-star",
    "tab": "trace",
    "title": "なぞりがき ほし",
    "desc": "てんせんをなぞる・季節"
   },
   {
-   "id": "t-diff-oni",
+   "id": "a-shinkansen",
+   "tab": "art",
+   "title": "ぬりえ しんかんせん",
+   "desc": "太い線・のりもの"
+  },
+  {
+   "id": "d-airplane",
    "tab": "trace",
-   "title": "ちがいさがし おにと まめ",
-   "desc": "3つのちがい・節分"
+   "title": "てんつなぎ ひこうき",
+   "desc": "1〜15・のりもの"
+  },
+  {
+   "id": "a-elephant",
+   "tab": "art",
+   "title": "ぬりえ ぞう",
+   "desc": "太い線・どうぶつ"
+  },
+  {
+   "id": "s-valentine",
+   "tab": "art",
+   "title": "ぬりえ バレンタイン(ハートとチョコ)",
+   "desc": "くわしい線画・季節"
+  },
+  {
+   "id": "t-trace-strawberry",
+   "tab": "trace",
+   "title": "なぞりがき いちご",
+   "desc": "てんせんをなぞる・たべもの"
+  },
+  {
+   "id": "a-patrol-car",
+   "tab": "art",
+   "title": "ぬりえ パトカー",
+   "desc": "太い線・のりもの"
+  },
+  {
+   "id": "a-giraffe",
+   "tab": "art",
+   "title": "ぬりえ きりん",
+   "desc": "くわしい線画・どうぶつ"
+  },
+  {
+   "id": "t-maze-airplane",
+   "tab": "trace",
+   "title": "めいろ ひこうきの くうこう",
+   "desc": "太い線・のりもの"
+  },
+  {
+   "id": "s-birthday-cake",
+   "tab": "art",
+   "title": "ぬりえ おたんじょうびケーキ",
+   "desc": "くわしい線画・おいわい"
   }
  ]
 }

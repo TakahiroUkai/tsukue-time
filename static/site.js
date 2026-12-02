@@ -125,6 +125,22 @@
   });
 })();
 
+/* 印刷した回数を数える(印刷ボタンでも、ブラウザの印刷でも)。送るのはページの種類だけで、名前などの入力内容は送らない */
+(function () {
+  try {
+    if (!document.querySelector('[data-print]')) return;
+    var last = 0;
+    window.addEventListener('beforeprint', function () {
+      var now = Date.now();
+      if (now - last < 3000) return;
+      last = now;
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'print_sheet', { page_path: location.pathname });
+      }
+    });
+  } catch (e) {}
+})();
+
 /* 狭い画面でタブが横に並ぶとき、いま開いているタブが見えるようにする */
 (function () {
   try {

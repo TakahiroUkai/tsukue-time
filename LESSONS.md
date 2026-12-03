@@ -26,6 +26,7 @@
 - この実行環境では WebFetch を直接使えず、web-fetch エージェント経由になる。add_repo / claude-artifacts のツールは見つからなかった(未確認:環境の設定)。
 - Cambridge Core の core-reader ページ(cambridge.org/core/product/.../core-reader)は、offset 0 のあと offset 117000 で取り直すと、本文の最後(限界・結論)まで逐語で読めた(2026-11-08)。PAR(par.nsf.gov)のURLは、別の論文が返ることがあった。
 - ニュース記事や学会抄録の報道は、一次情報ではない。選ばない。
+- 研究者の大学サイトにある論文PDF(cmu.edu)は、offset 0 と 39000 で最後まで読めた。doi.org と PubMed は PROVENANCE_REQUIRED、psycnet.apa.org は robots_disallowed で開けなかった(2026-12-04)。
 
 ## 見送った候補
 
@@ -127,6 +128,8 @@
 | 乳幼児の食べ物への繰り返し接触のレビュー(Spill ら, Am J Clin Nutr, 2019, PubMed 30982874) | PubMedが client_error、OUPが PROVENANCE_REQUIRED で本文を読めなかった。未確認 |
 | 昼寝とおぼえる力のメタ分析(Souabni ら, Sleep Medicine, 2025, 10.1016/j.sleep.2025.106649) | 本文は最後まで読めたが、件数(27と31)、調整変数の結果の記述、引用番号が本文内で食い違う。1回の昼寝の実験が中心で家庭に落とし込みにくく、3歳以上の群は出版バイアスの疑い |
 | 外あそびと24時間の動きのシステマティックレビュー(James ら, J Sport Health Sci, 2025, 10.1016/j.jshs.2025.101115) | 本文は最後まで読めたが、対象が1.6〜15.5歳で幼児に限られず、横断研究が中心で確かさは低〜とても低。本文・表・要旨の食い違いが17か所 |
+| 数字すごろくの総説(Siegler, Child Development Perspectives, 2009) | 新しい実験ではなく、限界の記述がなく、数字の多くが図だけ |
+| 幼児のボードゲームと数学的推論(Koç ら, Frontiers in Psychology, 2026, fpsyg.2026.1862028) | 24人の予備的な準実験で、本文の統計に食い違いが多い |
 
 ## 実行ログ
 
@@ -166,3 +169,4 @@
 - 2026-12-01: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、toddlers meta-analysis play language、cluster RCT sleep/mealtime/emotion、bedtime story / reading RCT、parenting meta-analysis 2–5 years。取得を試みたのは上の1件(基準外)。ほかは見送り済み(PLOS ONE 0340068、画面時間のメタ分析、JMIR 70886 など)の再出現か、医療・療育寄り(DLD・ADHD・知的障害)で選ばず。nature.com 系・ora.ox.ac.uk 等は未取得(未確認)。この実行では add_repo と claude-artifacts のツールは使わず(リポジトリは既にあり git pull --ff-only で最新)、追加が無いのでArtifactは更新していない。
 - 2026-12-02: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、vegetables repeated exposure meta-analysis、outdoor/sleep/screen。確認した候補は上の2件で基準外。eprints.whiterose.ac.uk のPDFは web-fetch で offset 0・39911・79822 と取り直すと逐語で読めた(参考文献の一部は要約)。PubMed・OUPは読めず。この実行では add_repo と claude-artifacts のツールは使わず(リポジトリは既にあり main で ff 済み)、追加が無いのでArtifactは更新していない。次回は、検索結果の段階で見送り表と照らし、機関リポジトリでなく出版社の全文HTML(PLOS・Frontiers・MDPI)から、幼児一般のRCT/メタ分析を探す。
 - 2026-12-03: 追加なし(見送り)。検索語は preschool RCT parents PLOS/Sci Rep/BMC、meta-analysis nap/free play/picture book、outdoor play/picky eating。全文を読めた2件(上の昼寝・外あそび。ScienceDirect の OA 論文は web-fetch で offset 0・39924 により最後近くまで逐語で読めた)は基準外。この実行では add_repo と claude-artifacts のツールは見つからず、追加が無いのでArtifactは更新していない。次回は、幼児一般・結果の数字が一貫する試験を、検索結果の段階で年齢範囲を確かめてから取る。
+- 2026-12-04: 追加あり(Developmental Psychology 2013, Laski & Siegler。数字すごろくの数え方の実験。cmu.edu の全文PDF)。検索語は number board games preschool、Ramani Siegler PDF。最新の研究に絞らず、長く知られた知見を著者の大学サイトの全文で確かめると、基準を満たせた。反対の結果の試験(James-Brabham ら, 2024。Loughborough大学のリポジトリの要旨)は注意に入れた。add_repo / claude-artifacts のツールは見つからず、Artifactツールで更新を試みる。

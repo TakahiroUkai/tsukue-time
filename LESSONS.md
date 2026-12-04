@@ -27,6 +27,7 @@
 - Cambridge Core の core-reader ページ(cambridge.org/core/product/.../core-reader)は、offset 0 のあと offset 117000 で取り直すと、本文の最後(限界・結論)まで逐語で読めた(2026-11-08)。PAR(par.nsf.gov)のURLは、別の論文が返ることがあった。
 - ニュース記事や学会抄録の報道は、一次情報ではない。選ばない。
 - 研究者の大学サイトにある論文PDF(cmu.edu)は、offset 0 と 39000 で最後まで読めた。doi.org と PubMed は PROVENANCE_REQUIRED、psycnet.apa.org は robots_disallowed で開けなかった(2026-12-04)。
+- 著者の研究室サイトの論文PDF(jlnrd.github.io)は、offset 0 と 39000 で本文の最後(限界・結論)まで読めた。doi.org は PROVENANCE_REQUIRED で開けなかった(2026-12-05)。
 
 ## 見送った候補
 
@@ -170,3 +171,4 @@
 - 2026-12-02: 追加なし(見送り)。検索語は preschool RCT parents PLOS ONE 2026、vegetables repeated exposure meta-analysis、outdoor/sleep/screen。確認した候補は上の2件で基準外。eprints.whiterose.ac.uk のPDFは web-fetch で offset 0・39911・79822 と取り直すと逐語で読めた(参考文献の一部は要約)。PubMed・OUPは読めず。この実行では add_repo と claude-artifacts のツールは使わず(リポジトリは既にあり main で ff 済み)、追加が無いのでArtifactは更新していない。次回は、検索結果の段階で見送り表と照らし、機関リポジトリでなく出版社の全文HTML(PLOS・Frontiers・MDPI)から、幼児一般のRCT/メタ分析を探す。
 - 2026-12-03: 追加なし(見送り)。検索語は preschool RCT parents PLOS/Sci Rep/BMC、meta-analysis nap/free play/picture book、outdoor play/picky eating。全文を読めた2件(上の昼寝・外あそび。ScienceDirect の OA 論文は web-fetch で offset 0・39924 により最後近くまで逐語で読めた)は基準外。この実行では add_repo と claude-artifacts のツールは見つからず、追加が無いのでArtifactは更新していない。次回は、幼児一般・結果の数字が一貫する試験を、検索結果の段階で年齢範囲を確かめてから取る。
 - 2026-12-04: 追加あり(Developmental Psychology 2013, Laski & Siegler。数字すごろくの数え方の実験。cmu.edu の全文PDF)。検索語は number board games preschool、Ramani Siegler PDF。最新の研究に絞らず、長く知られた知見を著者の大学サイトの全文で確かめると、基準を満たせた。反対の結果の試験(James-Brabham ら, 2024。Loughborough大学のリポジトリの要旨)は注意に入れた。add_repo / claude-artifacts のツールは無く、非公開Artifactは Artifact ツールで更新できた(index.html は外側の枠を除いて再公開し、files で research.html・share.html を差し替え)。公開ページは web-fetch が PROVENANCE_REQUIRED で開けず、GitHubのデプロイ成功だけ確認した。
+- 2026-12-05: 追加あり(Child Development 2021, Leonard ら。大人が代わりにやると幼児のねばりが短くなる傾向)。候補は1件目で基準を満たした。長めの知見でも、著者サイトの全文PDFが読める研究から探すとうまくいく(2回目)。公開ページは web-fetch が PROVENANCE_REQUIRED で開けず、GitHubのデプロイ成功だけ確認した。非公開Artifactは Artifact ツールで更新した。

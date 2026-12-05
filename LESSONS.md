@@ -131,6 +131,7 @@
 | 外あそびと24時間の動きのシステマティックレビュー(James ら, J Sport Health Sci, 2025, 10.1016/j.jshs.2025.101115) | 本文は最後まで読めたが、対象が1.6〜15.5歳で幼児に限られず、横断研究が中心で確かさは低〜とても低。本文・表・要旨の食い違いが17か所 |
 | 数字すごろくの総説(Siegler, Child Development Perspectives, 2009) | 新しい実験ではなく、限界の記述がなく、数字の多くが図だけ |
 | 幼児のボードゲームと数学的推論(Koç ら, Frontiers in Psychology, 2026, fpsyg.2026.1862028) | 24人の予備的な準実験で、本文の統計に食い違いが多い |
+| "Helping" と "Being a helper" の声かけの実験(Bryan ら, Child Development, 2014) | 全文は読めたが、要旨と本文で比較条件・年齢の記述が食い違い、名詞の言い方の効果に否定的なメタ分析(Witkowska ら, 2024。要約の題名のみ、未確認)もある |
 
 ## 実行ログ
 
@@ -172,3 +173,4 @@
 - 2026-12-03: 追加なし(見送り)。検索語は preschool RCT parents PLOS/Sci Rep/BMC、meta-analysis nap/free play/picture book、outdoor play/picky eating。全文を読めた2件(上の昼寝・外あそび。ScienceDirect の OA 論文は web-fetch で offset 0・39924 により最後近くまで逐語で読めた)は基準外。この実行では add_repo と claude-artifacts のツールは見つからず、追加が無いのでArtifactは更新していない。次回は、幼児一般・結果の数字が一貫する試験を、検索結果の段階で年齢範囲を確かめてから取る。
 - 2026-12-04: 追加あり(Developmental Psychology 2013, Laski & Siegler。数字すごろくの数え方の実験。cmu.edu の全文PDF)。検索語は number board games preschool、Ramani Siegler PDF。最新の研究に絞らず、長く知られた知見を著者の大学サイトの全文で確かめると、基準を満たせた。反対の結果の試験(James-Brabham ら, 2024。Loughborough大学のリポジトリの要旨)は注意に入れた。add_repo / claude-artifacts のツールは無く、非公開Artifactは Artifact ツールで更新できた(index.html は外側の枠を除いて再公開し、files で research.html・share.html を差し替え)。公開ページは web-fetch が PROVENANCE_REQUIRED で開けず、GitHubのデプロイ成功だけ確認した。
 - 2026-12-05: 追加あり(Child Development 2021, Leonard ら。大人が代わりにやると幼児のねばりが短くなる傾向)。候補は1件目で基準を満たした。長めの知見でも、著者サイトの全文PDFが読める研究から探すとうまくいく(2回目)。公開ページは web-fetch が PROVENANCE_REQUIRED で開けず、GitHubのデプロイ成功だけ確認した。非公開Artifactは Artifact ツールで更新した。
+- 2026-12-06: 追加あり(Psychological Science 2018, Watts ら。おやつを待つ力の追跡)。長く知られた研究と、その確かめ直しは PMC の全文が offset 0・39000・78000・117000 で最後まで読めた。同じデータの再分析(Michaelson & Munakata 2020, escholarship)の反対の結果は注意に入れた。本文の表番号などに小さな誤記があるが、主な数字は本文と表で一致。

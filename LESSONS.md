@@ -132,6 +132,8 @@
 | 数字すごろくの総説(Siegler, Child Development Perspectives, 2009) | 新しい実験ではなく、限界の記述がなく、数字の多くが図だけ |
 | 幼児のボードゲームと数学的推論(Koç ら, Frontiers in Psychology, 2026, fpsyg.2026.1862028) | 24人の予備的な準実験で、本文の統計に食い違いが多い |
 | "Helping" と "Being a helper" の声かけの実験(Bryan ら, Child Development, 2014) | 全文は読めたが、要旨と本文で比較条件・年齢の記述が食い違い、名詞の言い方の効果に否定的なメタ分析(Witkowska ら, 2024。要約の題名のみ、未確認)もある |
+| 親が家で野菜を14日間あじみさせる無作為化試験(Fildes ら, J Acad Nutr Diet, 2014) | 全文は読めたが、脱落が大きい(割り付け1,006家庭のうち分析221家庭) |
+| 「スープを全部飲んで」と促すと食べる量はどうなるか(Galloway ら, Appetite, 2006, PMC2604806) | 全文は読めたが、人数の記述(27人と29人)、BMIとの相関の向き、要旨と検定結果が食い違う |
 
 ## 実行ログ
 
@@ -175,3 +177,4 @@
 - 2026-12-05: 追加あり(Child Development 2021, Leonard ら。大人が代わりにやると幼児のねばりが短くなる傾向)。候補は1件目で基準を満たした。長めの知見でも、著者サイトの全文PDFが読める研究から探すとうまくいく(2回目)。公開ページは web-fetch が PROVENANCE_REQUIRED で開けず、GitHubのデプロイ成功だけ確認した。非公開Artifactは Artifact ツールで更新した。
 - 2026-12-06: 追加あり(Psychological Science 2018, Watts ら。おやつを待つ力の追跡)。長く知られた研究と、その確かめ直しは PMC の全文が offset 0・39000・78000・117000 で最後まで読めた。同じデータの再分析(Michaelson & Munakata 2020, escholarship)の反対の結果は注意に入れた。本文の表番号などに小さな誤記があるが、主な数字は本文と表で一致。
 - 2026-12-07: 追加あり(Child Development 2013, Gunderson ら。1〜3歳の親のほめ方と7〜8歳の考え方)。検索語は Gunderson parent praise PMC。PMC3655123 は web-fetch の offset 0・39894 で本文の約79,800字(結果・限界まで)が逐語で読め、確認画面なし(約107,000字中、残りは参考文献など)。DOI は未開封(doi.org は PROVENANCE_REQUIRED のことが多い)。長く知られた知見を PMC の全文で確かめる方法が3回続けてうまくいった。Artifact は Artifact ツールで更新する。
+- 2026-12-08: 追加あり(Developmental Psychology 2008, Warneken & Tomasello。ごほうびと1歳8か月ごろのお手伝いの実験。Max Planck研究所の著者所属機関のPDFは1回で全文が読めた)。書誌は scholars.duke.edu の記録でも一致。野菜と食事の声かけの2件は上の表のとおり見送り。ごほうびの効果に反対する結果の研究は、今回の検索では見つけていない(未確認)。長く知られた短い論文を、研究機関のPDFで確かめる方法がうまくいった。

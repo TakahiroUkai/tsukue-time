@@ -1212,6 +1212,13 @@
    "added": "2026-12-06"
   },
   {
+   "id": "d-airplane",
+   "tab": "trace",
+   "title": "てんつなぎ ひこうき",
+   "desc": "1〜15・のりもの・まどもぬれる",
+   "added": "2026-12-08"
+  },
+  {
    "id": "a-shinkansen",
    "tab": "art",
    "title": "ぬりえ しんかんせん",

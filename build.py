@@ -34,8 +34,8 @@ HERO_IDS = ["s-xmas-bear", "h25-1", "d-rocket", "seal-rainbow", "cal-11", "abc1"
 TAB_REP = {"cards": "c-animals", "kana": "h25-1", "abc": "abc1", "art": "a-car", "seal": "seal-rainbow",
            "daily": "hira-challenge", "trace": "d-star", "plan": "week"}
 SEASON_TITLE = "いまの季節のシート(クリスマス・お正月)"
-SEASON_IDS = ["s-xmas", "s-christmas-wreath", "s-xmas-stocking", "seal-xmas", "d-tree",
-              "s-newyear", "s-newyear-sheep", "t-mochi"]
+SEASON_IDS = ["s-xmas", "s-xmas-stocking", "s-nenga-tora", "s-newyear", "t-mochi",
+              "t-count-newyear", "s-newyear-sheep", "t-maze-mochi", "s-christmas-wreath", "seal-xmas"]
 
 esc = html.escape
 

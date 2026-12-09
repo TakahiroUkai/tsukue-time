@@ -28,6 +28,7 @@
 - ニュース記事や学会抄録の報道は、一次情報ではない。選ばない。
 - 研究者の大学サイトにある論文PDF(cmu.edu)は、offset 0 と 39000 で最後まで読めた。doi.org と PubMed は PROVENANCE_REQUIRED、psycnet.apa.org は robots_disallowed で開けなかった(2026-12-04)。
 - 著者の研究室サイトの論文PDF(jlnrd.github.io)は、offset 0 と 39000 で本文の最後(限界・結論)まで読めた。doi.org は PROVENANCE_REQUIRED で開けなかった(2026-12-05)。
+- 著者の大学サイトの論文PDF(squarespace.com)は、web-fetch の offset 0 では約39,800字で切れて要約になり、offset 39810 で取り直すと最後まで(限界の節まで)逐語で読めた(2026-12-10)。PubMed は本文なしの空ページ、doi.org は PROVENANCE_REQUIRED で、書誌の確認に使えなかった(DOIはPDFの印字で確認)。
 
 ## 見送った候補
 
@@ -181,3 +182,4 @@
 - 2026-12-07: 追加あり(Child Development 2013, Gunderson ら。1〜3歳の親のほめ方と7〜8歳の考え方)。検索語は Gunderson parent praise PMC。PMC3655123 は web-fetch の offset 0・39894 で本文の約79,800字(結果・限界まで)が逐語で読め、確認画面なし(約107,000字中、残りは参考文献など)。DOI は未開封(doi.org は PROVENANCE_REQUIRED のことが多い)。長く知られた知見を PMC の全文で確かめる方法が3回続けてうまくいった。Artifact は Artifact ツールで更新する。
 - 2026-12-08: 追加あり(Developmental Psychology 2008, Warneken & Tomasello。ごほうびと1歳8か月ごろのお手伝いの実験。Max Planck研究所の著者所属機関のPDFは1回で全文が読めた)。書誌は scholars.duke.edu の記録でも一致。野菜と食事の声かけの2件は上の表のとおり見送り。ごほうびの効果に反対する結果の研究は、今回の検索では見つけていない(未確認)。長く知られた短い論文を、研究機関のPDFで確かめる方法がうまくいった。
 - 2026-12-09: 追加あり(PNAS 2013, Kurdziel ら。園の昼寝と絵の場所の記憶。PMC3808582 は offset 0・39894 で全文が読めた)。上の表の2件は見送り。要旨と考察で昼寝の習慣による違いの説明が合わない点と、77人→40人の絞り込みは、記事の注意に控えめに書いた。Artifact は Artifact ツールで更新する。
+- 2026-12-10: 追加あり(Infant Behavior and Development 2018, Dauch ら。おもちゃ4つと16個で比べた幼児の遊び)。検索は「fewer toys toddlers play」で、著者の大学サイトのPDFが見つかった。長く知られた知見を著者サイトの全文で確かめる方法が続けてうまくいった。PDFの「63%多い」は表の平均(11と7)から計算すると約57%で合わないため、記事には使わなかった。add_repo は使わず(リポジトリは既にあり main で ff)。

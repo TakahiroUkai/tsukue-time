@@ -138,6 +138,11 @@
 | 「なりきり」で幼児のねばりが変わる実験(White ら, Child Development, 2017) | 大学リポジトリのPDFが PROVENANCE_REQUIRED で、要旨しか読めなかった。未確認 |
 | 4歳ごろの合奏・歌と助け合い(Kirschner & Tomasello, Evol Hum Behav, 2010) | eva.mpg.de の全文は読めたが、主な結果の割合が図のみ、割り付けの説明が食い違い、再現しなかった追試(Baier ら, 2021)がある |
 | 幼児の食べ物の絵本と野菜(Heath ら, Frontiers in Psychology, 2014, fpsyg.2014.00191。"Let's look at leeks!") | 本文は最後まで読めたが、味見の主要な結果は有意でない(p=0.07)。年齢・人数・自由度・カイ二乗とp値の食い違いが10か所以上。対照群(本を見ない子)がなく、研究者は非盲検 |
+| 幼児の野菜の繰り返し提示(保育園, J Acad Nutr Diet 2012, O'Connell ら) | 介入園で食べた量が減り仮説と逆。園単位の割り付けで、表のモデルと本文の説明が合わず、人数も94人と71人で食い違う |
+| 親が行う野菜の食べ慣れ試験(J Acad Nutr Diet 2014, Fildes ら) | 表の数字が合わない(嫌いの人数11と割合48%)。回収率が約2割で、開始時の群の差もある |
+| 家庭での嫌いな野菜の食べ慣れ・5群比較(Holley ら) | 全体の群の差は有意でなく、対照との比較だけ差。片側検定らしく、表と本文の数字が複数食い違う。書誌が本文に無い |
+| 母と1歳半の子のスマホ使用中のやりとり(Frontiers in Psychology 2021, Konrad ら) | 54組で設計は良いが、「再開後の差」の統計値が食い違う(F=0.1でp=.38)ほか、事後比較の符号や因子分析の記述に矛盾 |
+| 指さしと実行機能・数の発達(Eur J Psychol Educ 2025, Taruscia ら) | 4〜6歳の相関研究で、本文と表で相関の数字が違い、家庭でできる介入ではない |
 
 ## 実行ログ
 
@@ -185,3 +190,4 @@
 - 2026-12-09: 追加あり(PNAS 2013, Kurdziel ら。園の昼寝と絵の場所の記憶。PMC3808582 は offset 0・39894 で全文が読めた)。上の表の2件は見送り。要旨と考察で昼寝の習慣による違いの説明が合わない点と、77人→40人の絞り込みは、記事の注意に控えめに書いた。Artifact は Artifact ツールで更新する。
 - 2026-12-10: 追加あり(Infant Behavior and Development 2018, Dauch ら。おもちゃ4つと16個で比べた幼児の遊び)。検索は「fewer toys toddlers play」で、著者の大学サイトのPDFが見つかった。長く知られた知見を著者サイトの全文で確かめる方法が続けてうまくいった。PDFの「63%多い」は表の平均(11と7)から計算すると約57%で合わないため、記事には使わなかった。add_repo は使わず(リポジトリは既にあり main で ff)。
 - 2026-12-11: 追加あり(Frontiers in Psychology 2017, Strouse & Ganea。紙と電子絵本の読み聞かせの違い)。検索は「picture book」の分野で、見送った1件(上の表, leeks)のあとに2件目で基準を満たした。frontiersin.org の /pdf URL は web-fetch の offset 0 と 39000 で最後まで逐語で読めた。/full と doi.org は PROVENANCE_REQUIRED で開けず、出典のURLは読めた /pdf にした。動物の名前のテストなど、本文内で食い違う分析は記事の結論に使わず、表と本文が一致する親子の行動の数字だけを使った。add_repo は使わず(リポジトリは既にあり ff で最新)。
+- 2026-12-12: 追加あり(Am J Clin Nutr 2007, Fisher ら。主菜の量と5〜6歳の食べる量の実験。PMC2531150 は offset 0・39000 で全文が読め、確認画面なし)。検索語は preschool vegetable repeated exposure、toddler tantrums、parent smartphone toddler、portion size Fisher。野菜の食べ慣れ3件、スマホ1件、指さし1件を見送り(上の表)。食事の分野は、先に結果が1つの数字(量)で読める実験から探すと通りやすい。doi.org は開けないため、出典URLは PMC。

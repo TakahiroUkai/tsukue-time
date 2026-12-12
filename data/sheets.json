@@ -1240,6 +1240,13 @@
    "added": "2026-12-10"
   },
   {
+   "id": "a-patrol-car",
+   "tab": "art",
+   "title": "ぬりえ パトカー",
+   "desc": "太い線・のりもの・白黒のぬり分け",
+   "added": "2026-12-12"
+  },
+  {
    "id": "t-trace-strawberry",
    "tab": "trace",
    "title": "なぞりがき いちご",

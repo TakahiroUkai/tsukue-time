@@ -145,6 +145,7 @@
 | 指さしと実行機能・数の発達(Eur J Psychol Educ 2025, Taruscia ら) | 4〜6歳の相関研究で、本文と表で相関の数字が違い、家庭でできる介入ではない |
 | 背景テレビと幼児の遊び(Schmidt ら, Child Development, 2008) | 本文PDF(typeset.io→scispace.com)が PROVENANCE_REQUIRED で読めなかった。未確認 |
 | 背景テレビと実行機能の調査(PMC8753321) | 横断の電話調査で親の回答のみ。本文と表の数字・符号が複数食い違う |
+| 画面を切り上げるときの研究 "Screen Time Tantrums"(Hiniker ら, CHI 2016) | 研究室のページは要旨だけで、本文PDFを取得できなかった。未確認 |
 
 ## 実行ログ
 
@@ -195,3 +196,4 @@
 - 2026-12-12: 追加あり(Am J Clin Nutr 2007, Fisher ら。主菜の量と5〜6歳の食べる量の実験。PMC2531150 は offset 0・39000 で全文が読め、確認画面なし)。検索語は preschool vegetable repeated exposure、toddler tantrums、parent smartphone toddler、portion size Fisher。野菜の食べ慣れ3件、スマホ1件、指さし1件を見送り(上の表)。食事の分野は、先に結果が1つの数字(量)で読める実験から探すと通りやすい。doi.org は開けないため、出典URLは PMC。
 - 2026-12-13: 追加あり(Cognition 2011, Bonawitz ら。大人が遊び方を教えると幼児の探索が減る傾向。PMC3369499 は offset 0・39894 で全文が読め、確認画面なし)。先に背景テレビの研究を2件確かめて見送り(上の表)。doi.org は PROVENANCE_REQUIRED で開けず、出典URLは PMC。長く知られた実験を PMC の全文で確かめる方法がうまくいった。
 - 2026-12-14: 追加あり(Cognition 2013, Kidd ら。約束が守られたあとの幼児の待ち時間の実験。PMC3730121 は offset 0・39893 で全文が読め、確認画面なし)。1件目で基準を満たした。検索語は Rational snacking Kidd。追試・反対の結果は今回の検索では見つけていない(未確認)。「9人の男子と5人の女子」の表記は1群分と読めるが明記がないため使わなかった。
+- 2026-12-15: 追加あり(Developmental Science 2011, Gunderson & Levine。目の前の物の数の話と幼児の数の理解。PMC3177161 は offset 0・39894 で本文が最後まで読め、確認画面なし)。画面の切り上げ方の研究は本文が取れず見送り(上の表)。長く知られた研究を PMC の全文で確かめる方法がうまくいった。本文の一部の説明(73%の内訳、テストの合格基準)に食い違いがあるが、記事に使った数字は本文と表で一致。

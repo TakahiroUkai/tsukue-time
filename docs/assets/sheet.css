@@ -13,10 +13,10 @@
 .in::placeholder{color:#c2c2c2}
 
 .cards{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;min-height:0}
-.card{border:.3cqw dashed #8a8a8a;margin:-.15cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8cqw}
-.card .pic{font-size:15cqw;line-height:1.1}
+.card{border:.3cqw dashed #8a8a8a;margin:-.15cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6cqw}
+.card .pic{font-size:12cqw;line-height:1.1}
 .card .w{font-family:var(--f-hand);font-size:6.5cqw;font-weight:600;line-height:1.2}
-.card .hint{font-size:2.3cqw;color:var(--sheet-mute)}
+.card .hint{font-size:2.3cqw;line-height:1.3;color:var(--sheet-mute)}
 
 .trows{display:flex;flex-direction:column;gap:1.2cqw}
 .trow{display:grid;grid-template-columns:repeat(6,1fr);gap:1cqw}

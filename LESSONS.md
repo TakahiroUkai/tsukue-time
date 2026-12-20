@@ -157,6 +157,7 @@
 | 親が選択肢を出すことと幼児の実行機能(Castelo ら, Frontiers in Psychology, 2022, fpsyg.2021.773492。PMC8802749) | 全文は offset 0・39894 で最後まで読めたが、4つの標本を合わせた横断の相関研究(366人)。親の人数が合わない(182+178=360)、低所得の2標本では選択肢の結果が成り立たない、本文が「どの標本でも」と言い過ぎ。著者に測定会社の株式保有あり |
 | ごっこ遊びゲームと感情のコントロール(Goldstein & Lerner, Developmental Science, 2018, desc.12603) | 全文は最後まで読めたが、教室の人数の合計が97と合わない、効果量なし、多重比較の補正なし、7つの結果のうち有意は2つ、要旨・本文・表の食い違いが10か所。介入は研究者が園で実施し、家庭に落とし込みにくい |
 | 親子で遊ぶ実行機能ゲーム "No Touch Pig"(Sobel ら, IDC 2019, 10.1145/3311927.3323132) | 学会論文で37組。主な結果は p=0.049 の「ぎりぎり有意」で、報告の統計値からは解析人数が33人ほどに見え、要旨と本文の書き方が食い違う。商品のゲームの評価 |
+| 幼児の手伝いに親の励ましは影響するか(Warneken & Tomasello, Infancy, 2013) | 差なしの結果(帰無仮説の受容)が結論の1つ。本文の人数が合わない(未達成11人と内訳9人)、自由度の食い違い、脱落が多い(実験1は最終36人に対し除外23人)。既存の「お手伝いとごほうび」記事とも近い |
 
 ## 実行ログ
 
@@ -213,3 +214,4 @@
 - 2026-12-18: 追加あり(Developmental Psychology 2012, Levine ら。パズルあそびと4歳半ごろの空間課題。PMC3289766 は web-fetch の offset 0・39894 で、前付けから考察・謝辞まで読めた。未読は付録の後半と参考文献)。検索語は emotion words parent talk、Rowe Goldin-Meadow gesture、Levine early puzzle play。身ぶりの研究2件は上の表のとおり見送り。web-fetch の要約が「全文読めた」と誤って伝えることがあり、字数で確かめた。doi.org は未確認(PMCのメタデータの値を使用)。
 - 2026-12-19: 追加あり(Scand J Med Sci Sports 2020, McGowan ら。体を動かす20分の学習と、そのあとの集中。51人のクロスオーバー実験)。検索は preschoolers physical activity break attention。著者の大学サイトのPDF(hbcl.msu.edu)は offset 0 の1回で最後まで読めた(44,780字)。昼寝と感情の実験(deepblue のPDFは本文でなくHTMLが返った)は小規模で見送り(上の表)。本文の自由度・強度の割合(『半分』と68%)に食い違いがあるため、記事には平均と声かけ回数だけを使った。doi.org は未開封。web-fetch は PMC 3〜4件を並べて頼むと後半が要約になるので、候補の確認は1〜2件ずつにする。
 - 2026-12-20: 追加なし(見送り)。検索語は preschoolers distraction waiting、toddler bedtime regularity、autonomy support choice、pretend play emotional control、no touch。全文を最後まで読めた3件(上の表)はいずれも、数字の食い違い・効果の小ささ・家庭に落とし込みにくい、のどれかで基準外。PMC8802749 と aep-arts.org の PDF は web-fetch の offset 0 と約39,900字で最後まで逐語で読めた。睡眠(Frontiers in Sleep 2023, frsle.2023.1197297)は候補に挙げただけで未取得(未確認)。非公開Artifactは追加が無いので更新していない。次回は、小規模でも表と本文の数字が合う実験を、検索結果の段階で人数と主要結果の差を確かめてから取る。
+- 2026-12-21: 追加あり(Child Development 2009, Frazier ら。幼児の「なぜ?」への答え方と子どもの反応。PMC2784636 は web-fetch の offset 0・39894・79788 で最後まで逐語で読め、確認画面なし)。検索語は toddlers helping parents reactions、Frazier Gelman Wellman。1件目(Warneken 2013, eva.mpg.de のPDF。offset 0・39863 で全文読めた)は数字の食い違いと脱落で見送り(上の表)。本文の納得の割合(11.1%と11.6%)が食い違うため、記事では該当の数字を使わず、表と本文が一致する数字だけを使った。doi.org は未開封(PMCの表記を使用)。

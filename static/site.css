@@ -55,6 +55,7 @@ footer.site p{margin:4px 0}
 .strip span{display:block;font-size:12px;line-height:1.4;margin-top:4px;color:var(--ink)}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0!important}
 .quick a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.quick a.sea{background:#fff4e0;color:#7a4300;border:1px solid #e0a34a}
 .quick a:last-child{background:var(--panel);color:var(--accent);border:1px solid var(--accent)}
 @media (min-width:601px){.strip li{width:150px}.strip{overflow-x:visible;flex-wrap:wrap}}
 .tabcards .card img{aspect-ratio:210/160;height:auto;object-fit:cover;object-position:top}
@@ -110,6 +111,7 @@ nav.tabs a.rs-link{font-weight:700;color:var(--accent)}
 @media (max-width:600px){
   nav.tabs{flex-wrap:nowrap;overflow-x:auto;width:100%;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
   nav.tabs a{white-space:nowrap;flex:0 0 auto}
+  nav.tabs{background:linear-gradient(to right,var(--panel) 30%,rgba(255,255,255,0)) left center/24px 100% no-repeat local,linear-gradient(to left,var(--panel) 30%,rgba(255,255,255,0)) right center/24px 100% no-repeat local,linear-gradient(to right,rgba(24,38,44,.22),rgba(24,38,44,0)) left center/10px 100% no-repeat scroll,linear-gradient(to left,rgba(24,38,44,.22),rgba(24,38,44,0)) right center/10px 100% no-repeat scroll}
   .tabcards{grid-template-columns:repeat(2,1fr);gap:10px}
   .tabcards .card .b{padding:10px 12px 12px}
   .tabcards .card .t{font-size:15px;line-height:1.4}

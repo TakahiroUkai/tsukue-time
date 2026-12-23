@@ -309,16 +309,18 @@ def build_index():
         % (SHEET_BY_ID[i]["tab"], i, i, esc(SHEET_BY_ID[i]["title"]), esc(SHEET_BY_ID[i]["title"]))
         for i in HERO_IDS if i in SHEET_BY_ID and thumb_exists(i))
     quick = "".join('<a href="%s/">%s</a>' % (tid, esc(TAB[tid]["label"])) for tid in ("art", "kana", "trace"))
+    season_ids_ok = [i for i in SEASON_IDS if i in SHEET_BY_ID]
+    season_link = '<a class="sea" href="#season">いまの季節のシート</a>' if season_ids_ok else ""
     out += ('<section class="hero"><div class="wrap"><h1>%s</h1><p class="lead">%s。気になるシートを選んで、そのままA4で印刷できます。</p>'
-            '<ul class="strip">%s</ul><p class="quick">%s<a href="#kinds">ほかの種類も見る</a></p></div></section>'
-            % (esc(CFG["name"]), esc(CFG["subtitle"]), strip, quick))
+            '<ul class="strip">%s</ul><p class="quick">%s%s<a href="#kinds">ほかの種類も見る</a></p></div></section>'
+            % (esc(CFG["name"]), esc(CFG["subtitle"]), strip, season_link, quick))
     out += '<main><div class="wrap">'
     out += '<h2 id="kinds">シートの種類</h2><ul class="grid tabcards">%s</ul>' % tabcards
     out += '<h2>%s</h2><ul class="grid">%s</ul>' % (latest_title, "".join(card(s, rel) for s in latest))
     shown = {s["id"] for s in latest}
     season = [SHEET_BY_ID[i] for i in SEASON_IDS if i in SHEET_BY_ID and i not in shown][:6]
     if season:
-        out += '<h2>%s</h2><ul class="grid">%s</ul>' % (SEASON_TITLE, "".join(card(s, rel) for s in season))
+        out += '<h2 id="season">%s</h2><ul class="grid">%s</ul>' % (SEASON_TITLE, "".join(card(s, rel) for s in season))
     out += ('<h2>%s</h2><ul class="grid tabcards"><li class="card"><a href="ti-sensei/"><div class="b"><div class="t">%s</div>'
             '<div class="d">%s</div></div></a></li></ul>' % (esc(TI["short"]), esc(TI["label"]), esc(TI["lead"])))
     out += research_block(rel, 3)

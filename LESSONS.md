@@ -13,7 +13,7 @@
 4. 古くなったり、直ったりした注意は消す。この文書は100行以内を目安に、短く保つ。
 5. 書くのは、その実行で自分が確かめたことだけ。推測は「未確認」と付ける。
 
-## 取得の注意(2026-11-03 更新)
+## 取得の注意(2026-12-25 更新)
 
 - web-fetch エージェント経由で、Frontiersの一部(fped.2025.1609714)は権限エラー、jpeds.comは client_error で読めなかった(2026-11-03)。
 - 本文の取得は、1回で約39,000字までしか返らないことがある(それ以降は要約になる)。要約の数字は使わない。続きは offset を指定して取り直す。PMC(pmc.ncbi.nlm.nih.gov)はこの方法で続きを読めた。JAMA(jamanetwork.com)は、同じ位置で切れて続きを読めなかった。
@@ -29,6 +29,7 @@
 - 研究者の大学サイトにある論文PDF(cmu.edu)は、offset 0 と 39000 で最後まで読めた。doi.org と PubMed は PROVENANCE_REQUIRED、psycnet.apa.org は robots_disallowed で開けなかった(2026-12-04)。
 - 著者の研究室サイトの論文PDF(jlnrd.github.io)は、offset 0 と 39000 で本文の最後(限界・結論)まで読めた。doi.org は PROVENANCE_REQUIRED で開けなかった(2026-12-05)。
 - 著者の大学サイトの論文PDF(squarespace.com)は、web-fetch の offset 0 では約39,800字で切れて要約になり、offset 39810 で取り直すと最後まで(限界の節まで)逐語で読めた(2026-12-10)。PubMed は本文なしの空ページ、doi.org は PROVENANCE_REQUIRED で、書誌の確認に使えなかった(DOIはPDFの印字で確認)。
+- MIT のドメインの機関PDF(mitili.mit.edu)は、web-fetch の offset 0 のあと offset 39837 で最後まで逐語で読めた。SendMessage で同じエージェントに offset を指定して続けると通りやすい(2026-12-25)。
 
 ## 見送った候補
 
@@ -159,6 +160,8 @@
 | 親子で遊ぶ実行機能ゲーム "No Touch Pig"(Sobel ら, IDC 2019, 10.1145/3311927.3323132) | 学会論文で37組。主な結果は p=0.049 の「ぎりぎり有意」で、報告の統計値からは解析人数が33人ほどに見え、要旨と本文の書き方が食い違う。商品のゲームの評価 |
 | 幼児の手伝いに親の励ましは影響するか(Warneken & Tomasello, Infancy, 2013) | 差なしの結果(帰無仮説の受容)が結論の1つ。本文の人数が合わない(未達成11人と内訳9人)、自由度の食い違い、脱落が多い(実験1は最終36人に対し除外23人)。既存の「お手伝いとごほうび」記事とも近い |
 | 虐待のあった家庭の親への思い出話トレーニング(Valentino ら, Child Abuse Negl, 2013, PMC3740088) | 44組の予備試験(待機群比較)で、対象が虐待の認定を受けた家庭。主要な「くわしく話す」の差は p=.08。本文は約41%しか逐語で読めなかった |
+| 親が理由を添えると幼児の従う行動が増えるか(Wilder ら, J Appl Behav Anal, 2010, PMC2998253) | 単一事例の実験で6人(3〜4歳)。治療の結果の数字が図だけで本文にない。考察は約39,900字以降で逐語で読めず |
+| 古典的な道徳の物語と正直さ(Lee ら, Psychological Science, 2014) | SAGEが有料で本文を読めず、要旨しか確かめられない |
 
 ## 実行ログ
 
@@ -219,3 +222,4 @@
 - 2026-12-22: 追加あり(Child Development 2013, Brownell ら。18か月と24か月の51人の「分ける」実験。PMC3578097)。検索語は emotion words / toddlers sharing / preschool sleep。感情の承認と幼児のねばり(Developmental Psychology 系, PubMed 38695535)は PubMed が確認画面、大学リポジトリのPDFは JavaScript 必須の読み込みページで本文を取れず見送り(未確認)。PMC3578097 は web-fetch の offset 0 では方法の途中(約39,894字)で切れ、offset 39894 と 79788 で結果・考察・限界まで読めたが、方法の節(課題と合図の詳細)は逐語で読んでいない。記事には結果の数字と要旨の人数だけを使った。doi.org は未開封(PMCの表記を使用)。
 - 2026-12-23: 追加あり(Child Development 2013, Fisher ら。ガイドつきの遊びと図形の見分け。著者所属の研究室サイトのPDF templeinfantlab.com は web-fetch の1回(30,349字)で全文が読めた)。検索語は guided play preschoolers Child Development。睡眠の実験(Berger 2011)は小規模で見送り済みのため選ばず。本文の統計に小さな誤記(三次の対比 F=2.21 で p<.01、p値の丸め、15分と13分)があるため、記事には表の平均と主要な事後比較だけを使った。DOIは本文の印字(doi.org は未開封)。web-fetch は引用が短く制限されるため、数字は表の値を逐語で出してもらって確かめた。
 - 2026-12-24: 追加あり(Journal of Family Psychology 2011, Hale ら。寝る前のお話・歌などの習慣と、2年後の睡眠・語彙。PMC3134391)。検索語は elaborative reminiscing、mental state talk、bedtime routine cohort。思い出話の研究(上の表)は対象と規模で見送り。PMC3134391 は web-fetch の offset 0・39894 で結果・考察・限界まで逐語で読め、確認画面なし(79,788以降は参考文献)。本文の「約0.3時間/0.2時間」は表の0.26/0.16の丸めのため、記事には表の値を使った。doi.org は未開封(PMCの表記を使用)。取得は web-fetch エージェントへの SendMessage で offset を指定して続けると通りやすい。
+- 2026-12-25: 追加あり(Psychological Science 2018, Romeo ら。家庭の録音で数えた大人と子の「やりとり」の回数と、ことばの得点・脳の反応。36人、4歳半〜6歳10か月)。検索語は moral stories honesty、conversational turns Romeo。正直さの研究は有料で見送り(上の表)。MIT の機関PDFは web-fetch の offset 0 で約39,800字まで、offset 39837 で最後まで逐語で読めた。volume/issue は本文になく、DOIも doi.org は未開封のため、出典は雑誌名・年・DOI・PDFのURLだけにした。ことばの分野が既存記事と近いが、「やりとり」の回数という別の角度で選んだ。

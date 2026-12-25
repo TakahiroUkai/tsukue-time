@@ -162,6 +162,7 @@
 | 虐待のあった家庭の親への思い出話トレーニング(Valentino ら, Child Abuse Negl, 2013, PMC3740088) | 44組の予備試験(待機群比較)で、対象が虐待の認定を受けた家庭。主要な「くわしく話す」の差は p=.08。本文は約41%しか逐語で読めなかった |
 | 親が理由を添えると幼児の従う行動が増えるか(Wilder ら, J Appl Behav Anal, 2010, PMC2998253) | 単一事例の実験で6人(3〜4歳)。治療の結果の数字が図だけで本文にない。考察は約39,900字以降で逐語で読めず |
 | 古典的な道徳の物語と正直さ(Lee ら, Psychological Science, 2014) | SAGEが有料で本文を読めず、要旨しか確かめられない |
+| 18か月の社会経済的な背景による処理速度とことばの差(Fernald ら, Developmental Science, 2013, PMC3582035) | 本文は最後まで読めたが、48人で調査地と家庭の層がほぼ重なり(交絡)、限界の節がなく、F=8.6に対するp<.001など統計の記述が食い違う。ことばは既存記事と近く、親の不安をあおりやすい |
 
 ## 実行ログ
 
@@ -223,3 +224,4 @@
 - 2026-12-23: 追加あり(Child Development 2013, Fisher ら。ガイドつきの遊びと図形の見分け。著者所属の研究室サイトのPDF templeinfantlab.com は web-fetch の1回(30,349字)で全文が読めた)。検索語は guided play preschoolers Child Development。睡眠の実験(Berger 2011)は小規模で見送り済みのため選ばず。本文の統計に小さな誤記(三次の対比 F=2.21 で p<.01、p値の丸め、15分と13分)があるため、記事には表の平均と主要な事後比較だけを使った。DOIは本文の印字(doi.org は未開封)。web-fetch は引用が短く制限されるため、数字は表の値を逐語で出してもらって確かめた。
 - 2026-12-24: 追加あり(Journal of Family Psychology 2011, Hale ら。寝る前のお話・歌などの習慣と、2年後の睡眠・語彙。PMC3134391)。検索語は elaborative reminiscing、mental state talk、bedtime routine cohort。思い出話の研究(上の表)は対象と規模で見送り。PMC3134391 は web-fetch の offset 0・39894 で結果・考察・限界まで逐語で読め、確認画面なし(79,788以降は参考文献)。本文の「約0.3時間/0.2時間」は表の0.26/0.16の丸めのため、記事には表の値を使った。doi.org は未開封(PMCの表記を使用)。取得は web-fetch エージェントへの SendMessage で offset を指定して続けると通りやすい。
 - 2026-12-25: 追加あり(Psychological Science 2018, Romeo ら。家庭の録音で数えた大人と子の「やりとり」の回数と、ことばの得点・脳の反応。36人、4歳半〜6歳10か月)。検索語は moral stories honesty、conversational turns Romeo。正直さの研究は有料で見送り(上の表)。MIT の機関PDFは web-fetch の offset 0 で約39,800字まで、offset 39837 で最後まで逐語で読めた。volume/issue は本文になく、DOIも doi.org は未開封のため、出典は雑誌名・年・DOI・PDFのURLだけにした。ことばの分野が既存記事と近いが、「やりとり」の回数という別の角度で選んだ。
+- 2026-12-26: 追加あり(Developmental Psychology 2011, Cole ら。待つ場面での怒りと気そらしの、18〜48か月の変化。PMC3134567 は web-fetch の offset 0・39894・79788 で最後まで逐語で読め、確認画面なし)。検索語は Weisleder Fernald、toddler distraction waiting。1件目(Fernald 2013, PMC3582035)は上の表のとおり見送り。PMC3134567 は成長モデルの表と本文にp値・符号の食い違いが多く、abstractと結果も合わない箇所があるため、記事には表1・2の平均だけを使い、検定の数字は使わなかった。1区間=15秒の換算は目安と明記した。doi.org は未開封(出典は PMC と DOI の印字。pure.psu.edu の記録でも書誌が一致)。web-fetch の取得は、1件ずつ offset を指定して頼むと全文が読めた。

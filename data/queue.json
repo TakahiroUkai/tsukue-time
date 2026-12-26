@@ -383,6 +383,66 @@
    "tab": "trace",
    "title": "なぞりがき バナナ",
    "desc": "てんせんをなぞる・たべもの"
+  },
+  {
+   "id": "a-strawberry",
+   "tab": "art",
+   "title": "ぬりえ いちご",
+   "desc": "太い線・季節"
+  },
+  {
+   "id": "a-whale",
+   "tab": "art",
+   "title": "ぬりえ くじら",
+   "desc": "太い線"
+  },
+  {
+   "id": "a-snowflake-hat",
+   "tab": "art",
+   "title": "ぬりえ ぼうしと マフラー",
+   "desc": "太い線・季節"
+  },
+  {
+   "id": "a-ume",
+   "tab": "art",
+   "title": "ぬりえ うめの はな",
+   "desc": "くわしい線画・季節"
+  },
+  {
+   "id": "a-bear",
+   "tab": "art",
+   "title": "ぬりえ くま",
+   "desc": "太い線"
+  },
+  {
+   "id": "t-trace-whale",
+   "tab": "trace",
+   "title": "なぞりがき くじら",
+   "desc": "なぞり書き"
+  },
+  {
+   "id": "t-maze-strawberry",
+   "tab": "trace",
+   "title": "めいろ いちごがり",
+   "desc": "めいろ"
+  },
+  {
+   "id": "t-count-valentine",
+   "tab": "trace",
+   "title": "かぞえて ぬろう バレンタイン",
+   "desc": "数あそび・季節"
+  },
+  {
+   "id": "t-diff-strawberry",
+   "tab": "trace",
+   "title": "ちがいさがし いちご",
+   "desc": "ちがいさがし"
+  },
+  {
+   "id": "d-whale",
+   "tab": "trace",
+   "title": "てんつなぎ くじら",
+   "desc": "点つなぎ"
   }
  ]
 }
